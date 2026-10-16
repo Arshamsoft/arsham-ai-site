@@ -34,7 +34,7 @@ export default function PageHead({ title, subtitle, trail = [] }) {
       <div className="mt-6 flex items-end justify-between gap-8">
         <div className="max-w-3xl">
           <h1
-            className="hero-in font-display text-[clamp(2rem,4.6vw,3.4rem)] font-extrabold leading-[1.35]"
+            className="hero-in font-display text-[length:calc(clamp(2rem,4.6vw,3.4rem)*var(--fs,1))] font-extrabold leading-[1.35]"
             style={{ '--d': '80ms' }}
           >
             {title}

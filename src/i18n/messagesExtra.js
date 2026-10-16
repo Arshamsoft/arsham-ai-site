@@ -1,5 +1,11 @@
 // متن‌های بخش‌های جدید: حساب کاربری، پشتیبانی (تیکت)، فرم تماس و دستیار هوشمند — به ۷ زبان
 const fa = {
+  'video.title': 'ویدیوی معرفی',
+  'video.play': 'پخش ویدیوی معرفی',
+  'video.watch': 'تماشای ویدیو',
+  'video.badge': 'ویدیو',
+  'video.close': 'بستن ویدیو',
+  'video.unavailable': 'این ویدیو فعلاً در دسترس نیست.',
   'shop.download': 'دانلود',
   'shop.freeDownload': 'دانلود رایگان',
   'shop.buy': 'خرید',
@@ -111,6 +117,12 @@ const fa = {
 };
 
 const en = {
+  'video.title': 'Demo video',
+  'video.play': 'Play demo video',
+  'video.watch': 'Watch video',
+  'video.badge': 'Video',
+  'video.close': 'Close video',
+  'video.unavailable': 'This video is not available right now.',
   'shop.download': 'Download',
   'shop.freeDownload': 'Free download',
   'shop.buy': 'Buy now',
@@ -222,6 +234,12 @@ const en = {
 };
 
 const de = {
+  'video.title': 'Demo-Video',
+  'video.play': 'Demo-Video abspielen',
+  'video.watch': 'Video ansehen',
+  'video.badge': 'Video',
+  'video.close': 'Video schließen',
+  'video.unavailable': 'Dieses Video ist derzeit nicht verfügbar.',
   'shop.download': 'Herunterladen',
   'shop.freeDownload': 'Kostenlos herunterladen',
   'shop.buy': 'Jetzt kaufen',
@@ -333,6 +351,12 @@ const de = {
 };
 
 const ru = {
+  'video.title': 'Демо-видео',
+  'video.play': 'Воспроизвести демо-видео',
+  'video.watch': 'Смотреть видео',
+  'video.badge': 'Видео',
+  'video.close': 'Закрыть видео',
+  'video.unavailable': 'Это видео сейчас недоступно.',
   'shop.download': 'Скачать',
   'shop.freeDownload': 'Скачать бесплатно',
   'shop.buy': 'Купить',
@@ -444,6 +468,12 @@ const ru = {
 };
 
 const zh = {
+  'video.title': '演示视频',
+  'video.play': '播放演示视频',
+  'video.watch': '观看视频',
+  'video.badge': '视频',
+  'video.close': '关闭视频',
+  'video.unavailable': '该视频暂时无法播放。',
   'shop.download': '下载',
   'shop.freeDownload': '免费下载',
   'shop.buy': '立即购买',
@@ -555,6 +585,12 @@ const zh = {
 };
 
 const ja = {
+  'video.title': 'デモ動画',
+  'video.play': 'デモ動画を再生',
+  'video.watch': '動画を見る',
+  'video.badge': '動画',
+  'video.close': '動画を閉じる',
+  'video.unavailable': 'この動画は現在再生できません。',
   'shop.download': 'ダウンロード',
   'shop.freeDownload': '無料ダウンロード',
   'shop.buy': '購入する',
@@ -666,6 +702,12 @@ const ja = {
 };
 
 const ko = {
+  'video.title': '데모 영상',
+  'video.play': '데모 영상 재생',
+  'video.watch': '영상 보기',
+  'video.badge': '영상',
+  'video.close': '영상 닫기',
+  'video.unavailable': '이 영상은 지금 재생할 수 없습니다.',
   'shop.download': '다운로드',
   'shop.freeDownload': '무료 다운로드',
   'shop.buy': '구매하기',

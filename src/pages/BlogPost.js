@@ -10,6 +10,7 @@ import PageHead from '../components/PageHead';
 import Tile from '../components/Tile';
 import Button from '../components/Button';
 import StateMessage from '../components/StateMessage';
+import VideoPlayer from '../components/VideoPlayer';
 
 export default function BlogPost() {
   const { id } = useParams();
@@ -99,7 +100,12 @@ export default function BlogPost() {
             </p>
           ) : null}
 
-          {article.image ? (
+          {/* اگه مقاله ویدیو داشته باشه، ویدیو جای تصویر شاخص می‌شینه و تصویر، کاورِ ویدیو می‌شه */}
+          {article.video ? (
+            <Tile cut={28} className="mt-8" faceClassName="p-2.5">
+              <VideoPlayer url={article.video} poster={article.image} title={pick(article, 'title')} />
+            </Tile>
+          ) : article.image ? (
             <Tile cut={28} className="mt-8" faceClassName="p-2.5">
               <img src={article.image} alt="" className="max-h-[30rem] w-full object-cover" />
             </Tile>

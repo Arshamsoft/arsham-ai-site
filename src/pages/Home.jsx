@@ -16,7 +16,7 @@ import { LogoMark } from '../components/Logo';
 import { StarHalo } from '../components/Star';
 
 const PILLAR_ICONS = [FaBolt, FaLanguage, FaRegGem];
-const SECTION_TITLE = 'font-display text-[clamp(1.7rem,3vw,2.3rem)] font-extrabold';
+const SECTION_TITLE = 'font-display text-[length:calc(clamp(1.7rem,3vw,2.3rem)*var(--fs,1))] font-extrabold';
 
 export default function Home() {
   const { content } = useContent();
@@ -42,9 +42,9 @@ export default function Home() {
       <section className="relative">
         <div className="container-x grid items-center gap-16 pb-16 pt-10 md:pt-14 lg:grid-cols-[1.02fr_1fr] lg:gap-10 lg:pb-24">
           <div className="relative z-10">
-            <h1 className="hero-in font-display text-[clamp(2.1rem,5vw,3.8rem)] font-extrabold leading-[1.38]">{headline}</h1>
+            <h1 className="hero-in font-display text-[length:calc(clamp(2.1rem,5vw,3.8rem)*var(--fs,1))] font-extrabold leading-[1.38]">{headline}</h1>
             <p
-              className="hero-in mt-7 max-w-xl text-lg leading-9 text-muted md:text-[1.2rem] md:leading-10"
+              className="hero-in mt-7 max-w-xl text-lg leading-9 text-muted md:text-[length:calc(1.2rem*var(--fs,1))] md:leading-10"
               style={{ '--d': '140ms' }}
             >
               {pitch}
@@ -93,7 +93,7 @@ export default function Home() {
       ) : null}
 
       {/* پروژه‌ها قبل از فهرست خدمات: اول نمونه‌ی کار، بعد جزئیات */}
-      <section className="container-x pt-24">
+      <section data-fs="projects" className="container-x pt-24">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <Reveal as="h2" className={SECTION_TITLE}>
             {t('home.projectsTitle')}
@@ -136,7 +136,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="container-x pt-24">
+      <section data-fs="services" className="container-x pt-24">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <Reveal as="h2" className={SECTION_TITLE}>
             {nav('services')}

@@ -28,6 +28,7 @@ import Splash, { shouldShowSplash } from './components/Splash';
 import VisitTracker from './components/VisitTracker';
 import ChatWidget from './components/ChatWidget';
 import { logoMarkSvgString } from './components/Logo';
+import { sectionForPath } from './lib/typography';
 
 // تم ذخیره‌شده و آیکون تب مرورگر، قبل از اولین رندر (جهت و زبان صفحه در LanguageContext تنظیم می‌شه)
 (function prepareDocument() {
@@ -67,7 +68,7 @@ function Layout() {
       <ScrollProgress />
       <div className="relative z-10 flex min-h-screen flex-col">
         <Header />
-        <main key={pathname} className="page-enter flex-1">
+        <main key={pathname} data-fs={sectionForPath(pathname)} className="page-enter flex-1">
           <Outlet />
         </main>
         <Footer />

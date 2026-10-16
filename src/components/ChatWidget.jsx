@@ -248,7 +248,7 @@ export default function ChatWidget() {
   const hasUserMessage = messages.some((m) => m.role === 'user');
 
   return (
-    <div className="chat-root">
+    <div className="chat-root" data-fs="chat">
       {open ? (
         <div id="chat-panel" role="dialog" aria-label={t('chat.title')} className="chat-panel menu-in">
           <div className="flex items-center justify-between gap-3 border-b border-line/60 px-5 py-4">

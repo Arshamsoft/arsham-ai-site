@@ -9,6 +9,7 @@ import PageHead from '../components/PageHead';
 import Tile from '../components/Tile';
 import Button from '../components/Button';
 import ProductActions, { trackProductView } from '../components/ProductActions';
+import VideoPlayer from '../components/VideoPlayer';
 import Reveal from '../components/Reveal';
 import SkeletonGrid from '../components/SkeletonGrid';
 import StateMessage from '../components/StateMessage';
@@ -230,6 +231,7 @@ function ProductModal({ product, onClose }) {
     <div
       className="modal-backdrop"
       role="presentation"
+      data-fs="shop"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
@@ -294,10 +296,9 @@ function ProductModal({ product, onClose }) {
               ) : null}
 
               {product.video ? (
-                <video controls preload="none" className="mt-7 w-full bg-black/40">
-                  <source src={product.video} />
-                  {t('ui.videoUnsupported')}
-                </video>
+                <div className="mt-7">
+                  <VideoPlayer url={product.video} poster={images[0]} title={pick(product, 'title')} />
+                </div>
               ) : null}
 
               {product.hasFile && (product.platform || product.version) ? (

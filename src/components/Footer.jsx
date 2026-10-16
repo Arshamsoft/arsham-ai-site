@@ -34,7 +34,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="relative border-t border-line/60 bg-surface/50">
+    <footer data-fs="footer" className="relative border-t border-line/60 bg-surface/50">
       <div aria-hidden="true" className="pattern-band" />
 
       <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.1fr_1.2fr]">
